@@ -1,0 +1,6 @@
+{
+  "name": "Ruang Pecahan",
+  "description": "Game edukasi matematika interaktif kelas 4 SD untuk belajar pecahan senilai melalui visual pizza, pita pecahan, tantangan angka, dan laboratorium eksplorasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
